@@ -1,9 +1,31 @@
-Domain: FMCG Function: Sales / Promotions
+🛒 FMCG Sales Promotions Analysis – AtliQ Mart
+📌 Domain: FMCG | Function: Sales & Promotions
+📍 Situation
 
-Project Description:
+AtliQ Mart, a retail giant with 50 supermarkets across South India, ran large-scale promotions on AtliQ-branded products during Diwali 2023 and Sankranti 2024. The Sales Director, Bruce Haryali, wanted to quickly evaluate which promotions succeeded and which underperformed to plan better for the next festive campaign.
 
-AtliQ Mart is a retail giant with over 50 supermarkets in the southern region of India. All their 50 stores ran a massive promotion during the Diwali 2023 and Sankranti 2024 (festive time in India) on their AtliQ branded products. Now the sales director wants to understand which promotions did well and which did not so that they can make informed decisions for their next promotional period.
+🎯 Task
 
-Sales director Bruce Haryali wanted this immediately but the analytics manager Tony is engaged on another critical project. Tony decided to give this work to Peter Pandey who is the curious data analyst of AtliQ Mart. Since these insights will be directly reported to the sales director, Tony also provided some notes to Peter to support his work.
+Analyze sales and promotions data to uncover high-performing vs. low-performing campaigns and deliver insights for future promotional strategies.
 
+⚡ Action
+
+Conducted detailed analysis of promotion data across 50 stores
+
+Compared sales performance during festive campaigns vs. baseline periods
+
+Identified promotional types and product categories that drove the highest lift
+
+Built an interactive Power BI dashboard for quick executive decision-making
+
+Ensured results were business-focused, ready for direct reporting to leadership
+
+📊 Outcome
+
+Pinpointed top-performing promotions and highlighted underperforming ones
+
+Delivered data-backed recommendations for optimizing discounts, product bundling, and timing
+
+Empowered leadership with an on-demand dashboard to track promotional ROI in future campaigns
+🔗 View Dashboard
 Live dashboard - https://app.powerbi.com/view?r=eyJrIjoiNzc5MWM4YTQtOWM3ZS00ZDVjLTkyNTAtOWZmOWRiOWVhYWFiIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9
