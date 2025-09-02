@@ -27,5 +27,7 @@ Pinpointed top-performing promotions and highlighted underperforming ones
 Delivered data-backed recommendations for optimizing discounts, product bundling, and timing
 
 Empowered leadership with an on-demand dashboard to track promotional ROI in future campaigns
+
+
 🔗 View Dashboard
 Live dashboard - https://app.powerbi.com/view?r=eyJrIjoiNzc5MWM4YTQtOWM3ZS00ZDVjLTkyNTAtOWZmOWRiOWVhYWFiIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9
